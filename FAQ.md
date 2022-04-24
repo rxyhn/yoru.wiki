@@ -4,6 +4,6 @@ In this page, you can find frequently asked questions or issues on the dotfiles.
 ### Missing $TODO_PATH for `todo`
 
 + You can fix it by exporting to somewhere safe to store your to-dos. Example:
-  ```
-  $ export $TODO_PATH=$HOME/.cache/todofile
+  ```sh
+  export $TODO_PATH=$HOME/.cache/todofile
   ```
