@@ -26,8 +26,8 @@ In this page, you can find a more detailed step-by-step methods on how to instal
 | Lorem Ipsum | Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. |
 
 ### Required Fonts
-+ **Iosevka** - [here]([https://github.com/ryanoasis/nerd-fonts/](https://github.com/ryanoasis/nerd-fonts/))
++ **Iosevka** - [here](https://github.com/ryanoasis/nerd-fonts/)
 
-+ **Icomoon** - [here]([https://www.dropbox.com/s/hrkub2yo9iapljz/icomoon.zip?dl=0](https://www.dropbox.com/s/hrkub2yo9iapljz/icomoon.zip?dl=0))
++ **Icomoon** - [here](https://www.dropbox.com/s/hrkub2yo9iapljz/icomoon.zip?dl=0)
 
-+ **Material Design** - [here]([https://github.com/Templarian/MaterialDesign-Font](https://github.com/Templarian/MaterialDesign-Font))
++ **Material Design** - [here](https://github.com/Templarian/MaterialDesign-Font)
