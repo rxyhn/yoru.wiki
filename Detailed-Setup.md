@@ -36,7 +36,7 @@ In this page, you can find a more detailed step-by-step methods on how to instal
 + **[`Material Design`](https://github.com/Templarian/MaterialDesign-Font)**
 
 ## Changing User Preferences
-### Changing Default Applications (the tutorial™️)
+### Changing default applications (the tutorial™️)
 
 + First of all, spawn a terminal by pressing <kbd>Super</kbd> + <kbd>Return</kbd>. 
 + Once you have a terminal session active, you may want to navigate to the AwesomeWM config directory. You can do this by running `cd $HOME/.config/awesome`.
