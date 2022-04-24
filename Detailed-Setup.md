@@ -36,15 +36,15 @@ In this page, you can find a more detailed step-by-step methods on how to instal
 + **[`Material Design`](https://github.com/Templarian/MaterialDesign-Font)**
 
 ## Changing User Preferences
-### Changing default applications (the tutorial™️)
+### Changing default applications
 
-+ First of all, spawn a terminal by pressing <kbd>Super</kbd> + <kbd>Return</kbd>. 
++ First of all, spawn a terminal by pressing <kbd>Mod</kbd> + <kbd>Return</kbd>. 
 + Once you have a terminal session active, you may want to navigate to the AwesomeWM config directory. You can do this by running `cd $HOME/.config/awesome`.
 + Then, open up the file `rc.lua` with your favorite text editor like `vim` or `nano` (e.g `nano rc.lua`) and look up for the section named **`🌊 Default Applications`** and change the values to your liking.
 
 ### Changing applications on startup
 
-+ Once again, spawn a terminal by pressing <kbd>Super</kbd> + <kbd>Return</kbd>. 
++ Once again, spawn a terminal by pressing <kbd>Mod</kbd> + <kbd>Return</kbd>. 
 + Once you have a terminal session active, navigate to AwesomeWM config directory by running `cd $HOME/.config/awesome`.
 + Then, open up the file `configutation/autostart` with your favorite text editor like `vim` or `nano` (e.g `nano configutation/autostart`).
 + Lastly, change the values to your liking. To add a application, you can add `start <COMMAND TO START APP>` on the autostart file.
