@@ -26,6 +26,7 @@ In this page, you can find a more detailed step-by-step methods on how to instal
 | `ffmpeg` | Complete solution to record, convert and stream audio and video. | Screen Recording Tool |
 | `brightnessctl` | A program to read and control device brightness. | Screen Brightness Kontoller
 | `redshift` | Sets color temperature of display according to time of day. | Blue Light Widget |
+| `todo-bin` | Simple todo cli program written in Rust. :octocat: | TO-DO Widget |
 
 ### Required Fonts
 + **[`Iosevka`](https://github.com/ryanoasis/nerd-fonts/)**
