@@ -21,7 +21,7 @@ In this page, you can find a more detailed step-by-step methods on how to instal
 | `ncmpcpp` | Featureful ncurses based MPD client. | Music Player |
 | `playerctl` | MPRIS media player command-line controller. | Music Player CLI Controller |
 | `maim` | Make image. | Screenshot Tool |
-| `jq` | A lightweight and flexible command-line JSON processor. | Screenshot Tool |
+| `jq` | A lightweight and flexible command-line JSON processor. | Filtering Weather JSON Data |
 | `xclip` | Command line interface to the X11 clipboard. | Screenshot Tool |
 | `ffmpeg` | Complete solution to record, convert and stream audio and video. | Screen Recording Tool |
 | `brightnessctl` | A program to read and control device brightness. | Screen Brightness Kontoller
