@@ -31,3 +31,13 @@ In this page, you can find a more detailed step-by-step methods on how to instal
 + **Icomoon** - [here](https://www.dropbox.com/s/hrkub2yo9iapljz/icomoon.zip?dl=0)
 
 + **Material Design** - [here](https://github.com/Templarian/MaterialDesign-Font)
+
+## Changing User Preferences
+### Changing Default Applications (the tutorial™️)
+
++ First of all, spawn a terminal by pressing <kbd>Super</kbd><kbd>Shift</kbd><kbd>Return</kbd>. 
++ Once you have a terminal session active, you may want to navigate to the AwesomeWM config directory. You can do this by running
+  ```
+  cd $HOME/.config/awesome
+  ```
++ Then, open up the file `rc.lua` with your favorite text editor like `vim` or `nano` and look up for the section named **`🌊 Default Applications`** and change the values to your liking.
