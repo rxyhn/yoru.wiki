@@ -9,23 +9,23 @@ In this page, you can find a more detailed step-by-step methods on how to instal
 
 ### Other (Important) Dependencies
 
-| Name | Description |
-| ---- | ----------- |
-| [`picom-git`](https://github.com/yshui/picom) | A compositor for X11. |
-| `alacritty` | A modern terminal emulator that comes with sensible defaults, but allows for extensive configuration. |
-| `acpi`, `acpid`, `acpi_call` | A flexible and extensible daemon for delivering [ACPI events](https://wiki.archlinux.org/title/ACPI_modules "ACPI modules"). |
-| `wireless_tools` | A set of tools allowing to manipulate the Wireless Extensions. |
-| `pulseaudio`, `pulseaudio-alsa`, `alsa-tools`, `alsa-utils` | An alternative implementation of Linux sound support. |
-| `mpd`, `mpdris2` | Server-side application for playing music. |
-| `mpc` | Minimalist command line interface to MPD. |
-| `ncmpcpp` | Featureful ncurses based MPD client. |
-| `playerctl` | MPRIS media player command-line controller. |
-| `maim` | Make image. |
-| `jq` | A lightweight and flexible command-line JSON processor. |
-| `xclip` | Command line interface to the X11 clipboard. |
-| `ffmpeg` | Complete solution to record, convert and stream audio and video. |
-| `brightnessctl` | A program to read and control device brightness. |
-| `redshift` | Sets color temperature of display according to time of day. |
+| Name | Description | Why? |
+| ---- | ----------- | ---- |
+| [`picom-git`](https://github.com/yshui/picom) | A compositor for X11. | Compositor. |
+| `alacritty` | A modern terminal emulator that comes with sensible defaults, but allows for extensive configuration. | am kewl hackerman 1337 |
+| `acpi`, `acpid`, `acpi_call` | A flexible and extensible daemon for delivering [ACPI events](https://wiki.archlinux.org/title/ACPI_modules "ACPI modules"). | Battery Widgets |
+| `wireless_tools` | A set of tools allowing to manipulate the Wireless Extensions. | Wi-Fi Widgets |
+| `pulseaudio`, `pulseaudio-alsa`, `alsa-tools`, `alsa-utils` | An alternative implementation of Linux sound support. | Volume Widgets |
+| `mpd`, `mpdris2` | Server-side application for playing music. | Music Widgets |
+| `mpc` | Minimalist command line interface to MPD. | Music Widgets |
+| `ncmpcpp` | Featureful ncurses based MPD client. | Music Player |
+| `playerctl` | MPRIS media player command-line controller. | Music Player CLI Controller |
+| `maim` | Make image. | Screenshot Tool |
+| `jq` | A lightweight and flexible command-line JSON processor. | Screenshot Tool |
+| `xclip` | Command line interface to the X11 clipboard. | Screenshot Tool |
+| `ffmpeg` | Complete solution to record, convert and stream audio and video. | Screen Recording Tool |
+| `brightnessctl` | A program to read and control device brightness. | Screen Brightness Kontoller
+| `redshift` | Sets color temperature of display according to time of day. | Blue Light Widget |
 
 ### Required Fonts
 + **[`Iosevka`](https://github.com/ryanoasis/nerd-fonts/)**
@@ -33,7 +33,6 @@ In this page, you can find a more detailed step-by-step methods on how to instal
 + **[`Icomoon`](https://www.dropbox.com/s/hrkub2yo9iapljz/icomoon.zip?dl=0)**
 
 + **[`Material Design`](https://github.com/Templarian/MaterialDesign-Font)**
-
 
 ## Changing User Preferences
 ### Changing Default Applications (the tutorial™️)
