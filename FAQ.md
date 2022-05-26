@@ -1,22 +1,12 @@
-In this page, you can find frequently asked questions or issues on the dotfiles.
-
-## Common Issues
-### Missing $TODO_PATH for `todo`
-
-+ You can fix it by exporting the environment variable via your shell to somewhere safe to store your to-dos. Example:
-  ```sh
-  export $TODO_PATH=$HOME/.cache/todofile
-  ```
+In this page, you can find frequently asked questions
 
 ## Common Questions
 + **Configure theme's colors/aesthetics?**
-  - `awesome/theme/day/theme.lua` for light theme.
-  - `awesome/theme/night/theme.lua` for dark theme.
+  - `awesome/theme/theme.lua`
 + **Configure panels and bars?**
   - `awesome/ui`
 + **Configure start-up and default applications**
-  - `awesome/rc.lua`
-  - `awesome/configuration/autostart`
+  - `awesome/configuration/apps.lua`
 + **Configure Keybindings?**
   - `awesome/configuration/keys.lua`
 + **Configure client rules/behaviour?**
