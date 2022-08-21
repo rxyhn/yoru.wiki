@@ -5,13 +5,13 @@ In this page, you can find frequently asked questions
   - `awesome/theme/theme.lua`
 
 + **Configure panels and bars?**
-  - `awesome/ui`
+  - `awesome/ui/panels`
 
-+ **Configure start-up and default applications**
++ **Configure default applications**
   - `awesome/configuration/apps.lua`
 
-+ **Global configuration for modules and widgets?**
-	- `awesome/configuration/config.lua`
++ **Configure start-up applications**
+  - `awesome/configuration/autostart.lua`
 
 + **Configure Keybindings?**
   - `awesome/configuration/keys.lua`
@@ -20,10 +20,7 @@ In this page, you can find frequently asked questions
   - `awesome/configuration/ruled.lua`
 
 + **Configure client tags/workspaces?**
-  - `awesome/configuration/init.lua`
+  - `awesome/configuration/tags.lua`
 
 + **Configure the compositor?**
   - `awesome/configuration/picom.conf`
-
-+ **Configure rofi?**
-  - `awesome/configuration/rofi.rasi`
